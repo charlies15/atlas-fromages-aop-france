@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.idea/
+.venv/
+venv/
+.env
+/data/
+/export/
+/projet/
+*.tmp
+*.lock
